@@ -1,4 +1,9 @@
-Welcome to the GlobalGrub wiki!
+
+![BrandBoard](https://github.com/vallem13/GlobalGrub/assets/121201645/8efa9e22-52e6-4429-b2f3-97a40031e319)
+![globalgrub-high-resolution-logo-color-on-transparent-background](https://github.com/vallem13/GlobalGrub/assets/121201645/cb94e79a-f508-4920-aafc-3babf4859ed9)
+![globalgrub-high-resolution-color-logo](https://github.com/vallem13/GlobalGrub/assets/121201645/0aa7da7d-f295-42ad-9a59-a084c6052955)
+![globalgrub-website-favicon-color](https://github.com/vallem13/GlobalGrub/assets/121201645/3d2fe8b4-99af-4c95-9b71-b3cd2d0cf72d)
+
 
 ![image](https://github.com/vallem13/GlobalGrub/assets/76885889/9da2e54d-5983-4de1-aff2-fd9478a0dcfb)
 > Landing Page when user is not logged in
