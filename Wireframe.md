@@ -1,6 +1,19 @@
+Welcome to the GlobalGrub wiki!
 
-![BrandBoard](https://github.com/vallem13/GlobalGrub/assets/121201645/8d8b1ddc-1d8c-4de2-9bca-0528fc23c18f)
-![globalgrub-high-resolution-logo-color-on-transparent-background](https://github.com/vallem13/GlobalGrub/assets/121201645/1b4e6bcb-6046-4f81-95dc-24a867456476)
-![globalgrub-high-resolution-color-logo](https://github.com/vallem13/GlobalGrub/assets/121201645/444f25b5-59a1-405d-b4ed-2401afe281a5)
-![globalgrub-website-favicon-color](https://github.com/vallem13/GlobalGrub/assets/121201645/925f7af5-7648-4f73-ade5-8ff8190fda92)
+![image](https://github.com/vallem13/GlobalGrub/assets/76885889/9da2e54d-5983-4de1-aff2-fd9478a0dcfb)
+> Landing Page when user is not logged in
+
+![image](https://github.com/vallem13/GlobalGrub/assets/76885889/466d49f7-8c72-4ccc-a9d6-2d09de7d2345)
+> Landing Page when user is logged in
+
+![image](https://github.com/vallem13/GlobalGrub/assets/76885889/fe08694b-a5d4-4efa-929a-196d6ae6507c)
+> Restaurants page for a cuisine/country. 
+
+![image](https://github.com/vallem13/GlobalGrub/assets/76885889/22e7e1b7-7022-4cc7-a0dc-a41250be836a)
+> Menu item Page for a restaurant 
+
+![image](https://github.com/vallem13/GlobalGrub/assets/76885889/c8d9cb7b-8ceb-490b-a956-5d39f0eb352a)
+> Modals
+
+
 
